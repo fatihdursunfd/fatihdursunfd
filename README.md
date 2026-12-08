@@ -1,6 +1,6 @@
 # Hi, I'm Fatih 👋
 
-**Backend developer from Istanbul.** I build backend systems with .NET, and I ship products end to end: API, web and mobile.
+**Backend developer.** I build backend systems with .NET, and I ship products end to end: API, web and mobile.
 
 I've been writing code since high school and working professionally since 2022. Outside work I like to understand how technology actually works, all the way down from software architecture to how a transistor switches. I write about what I learn at **[fatihdursun.dev](https://fatihdursun.dev)**.
 
